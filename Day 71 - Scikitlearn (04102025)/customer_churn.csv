@@ -1,0 +1,21 @@
+customer_id,tenure,monthly_charges,total_charges,contract_type,internet_service,payment_method,churn
+C001,1,29.85,29.85,Monthly,DSL,Credit Card,1
+C002,34,56.95,1949.4,Yearly,Fiber,Electronic Check,0
+C003,2,53.85,108.15,Monthly,Fiber,Electronic Check,1
+C004,45,42.30,1845.0,Yearly,DSL,Bank Transfer,0
+C005,8,70.70,565.6,Monthly,Fiber,Electronic Check,1
+C006,22,99.65,2192.3,Yearly,Fiber,Credit Card,0
+C007,10,89.10,891.0,Monthly,Fiber,Electronic Check,1
+C008,60,29.75,1785.0,Yearly,DSL,Bank Transfer,0
+C009,12,49.95,599.4,Monthly,DSL,Mailed Check,0
+C010,24,74.35,1784.4,Yearly,Fiber,Credit Card,0
+C011,3,55.20,165.6,Monthly,Fiber,Electronic Check,1
+C012,5,65.35,326.75,Monthly,Fiber,Mailed Check,1
+C013,40,45.20,1808.0,Yearly,DSL,Credit Card,0
+C014,15,80.85,1212.75,Monthly,Fiber,Electronic Check,1
+C015,50,99.10,4955.0,Yearly,Fiber,Bank Transfer,0
+C016,6,25.10,150.6,Monthly,No,Mailed Check,0
+C017,20,95.75,1915.0,Yearly,Fiber,Electronic Check,0
+C018,9,60.20,541.8,Monthly,DSL,Credit Card,1
+C019,55,85.65,4710.75,Yearly,Fiber,Bank Transfer,0
+C020,4,40.10,160.4,Monthly,DSL,Electronic Check,1
